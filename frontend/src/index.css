@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --bg-color: hsl(0, 0%, 0%);
+  --text-color: hsl(0, 0%, 100%);
+  --accent-color: hsl(195, 98%, 51%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  transition: 0.3s;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
